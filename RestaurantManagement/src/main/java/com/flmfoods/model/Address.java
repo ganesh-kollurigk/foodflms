@@ -12,7 +12,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name="restaurants")
+@Table(name="address")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -29,5 +29,15 @@ public class Address {
 	private String pincode;
 	
 	private String state;
+
+	public Address(String landMark, String city, String pincode, String state) {
+		super();
+		this.landMark = landMark;
+		this.city = city;
+		this.pincode = pincode;
+		this.state = state;
+	}
+	
+	
 	
 }

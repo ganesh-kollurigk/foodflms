@@ -28,13 +28,25 @@ public class Item {
 	
 	private double itemRating;
 	
-	private boolean isAvailable;
+	private boolean isItemAvailable;
 	
 	private String itemType;
 	
 	private String itemCategory;
+
+	public Item(String itemName, double itemPprice, double itemRating, boolean isItemAvailable, String itemType,
+			String itemCategory) {
+		super();
+		this.itemName = itemName;
+		this.itemPprice = itemPprice;
+		this.itemRating = itemRating;
+		this.isItemAvailable = isItemAvailable;
+		this.itemType = itemType;
+		this.itemCategory = itemCategory;
+	}
 	
-	private Restaurant restaurant;
+	
+	
 	
 
 }
